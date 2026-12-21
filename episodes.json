@@ -9,5 +9,16 @@
     "duration_sec": 1092.6,
     "published": "2026-12-20T19:10:00-05:00",
     "guid": "architecture-podcast-ep01-a-temple-on-the-roof"
+  },
+  {
+    "number": 2,
+    "title": "Split Stone: A History of Slate Roofs",
+    "summary": "From the slate on Episode 1's roof to the stone itself: why slate splits, the Welsh quarries that roofed the nineteenth century and the people who worked them, the Welsh quarrying towns of Vermont, New York and Pennsylvania, and how a slater repairs a roof.",
+    "audio": "episode-02-split-stone.mp3",
+    "transcript": "episode-02-transcript.vtt",
+    "notes_html": "episode-02-notes.html",
+    "duration_sec": 750.9,
+    "published": "2026-12-20T19:58:00-05:00",
+    "guid": "architecture-podcast-ep02-split-stone"
   }
 ]

@@ -25,7 +25,46 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Sun, 20 Dec 2026 19:10:00 -0500</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 19:58:00 -0500</lastBuildDate>
+    <item>
+      <title>Split Stone: A History of Slate Roofs</title>
+      <itunes:title>Split Stone: A History of Slate Roofs</itunes:title>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>From the slate on Episode 1&#x27;s roof to the stone itself: why slate splits, the Welsh quarries that roofed the nineteenth century and the people who worked them, the Welsh quarrying towns of Vermont, New York and Pennsylvania, and how a slater repairs a roof.</description>
+      <itunes:summary>From the slate on Episode 1&#x27;s roof to the stone itself: why slate splits, the Welsh quarries that roofed the nineteenth century and the people who worked them, the Welsh quarrying towns of Vermont, New York and Pennsylvania, and how a slater repairs a roof.</itunes:summary>
+      <content:encoded><![CDATA[<p>Starting from the slate roof in Episode 1's photograph, this episode explains why slate splits into thin sheets and what gives it its colors. It follows the Welsh quarries that roofed the nineteenth century, including the Pennant family's Penrhyn Quarry, built partly on Jamaican plantation wealth, and the three-year Penrhyn strike. It then crosses to the Welsh quarrying towns of Vermont, New York and Pennsylvania and ends with the slater's tools, how a broken slate is replaced, and four ways to read a slate roof.</p>
+<p><strong>Places discussed</strong></p>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Penrhyn_quarry">Penrhyn Quarry</a>, Bethesda, Wales: consolidated after 1781; Great Strike 1900–03; still working</li>
+<li><a href="https://www.nationaltrust.org.uk/visit/wales/penrhyn-castle-and-garden/penrhyn-castle-and-slave-trade-history">Penrhyn Castle</a>, Bangor, Wales: the National Trust on the sugar and slate fortunes</li>
+<li><a href="https://en.wikipedia.org/wiki/Slate_industry_in_Wales">Dinorwig Quarry</a>, Llanberis, Wales: closed 1969</li>
+<li><a href="https://www.slatevalleymuseum.org/history">Slate Valley</a>, Granville, New York, to Fair Haven, Vermont</li>
+<li><a href="https://sah-archipedia.org/node/5736">Slate Belt</a>, Bangor and Pen Argyl, Pennsylvania</li>
+<li><a href="https://whc.unesco.org/en/decisions/7966">Slate Landscape of Northwest Wales</a>, UNESCO World Heritage Site, 2021</li>
+</ul>
+<p><strong>Principal sources</strong></p>
+<ul>
+<li><a href="https://www.nps.gov/orgs/1739/upload/preservation-brief-29-slate-roofs.pdf">NPS Preservation Brief 29: Slate Roofs</a> (colors, fading slates, tools, repairs, failures, Victorian patterns, sound test)</li>
+<li><a href="https://en.wikipedia.org/wiki/Slate">Slate</a> and <a href="https://en.wikipedia.org/wiki/Cleavage_(geology)">slaty cleavage</a> (Wikipedia)</li>
+<li><a href="https://www.jlconline.com/how-to/roofing/the-slate-valley_o/">Journal of Light Construction, the Slate Valley</a>; <a href="https://sites.google.com/view/theslatebelt/working-the-pit/roof-slate-and-shanties">Slate Belt, splitting shanties</a></li>
+<li><a href="https://museum.wales/collections/online/object/618dd0d2-e7d8-318f-b7c4-950fe9a33bdc">Museum Wales, slate size names</a>; <a href="https://cylchgronau.llyfrgell.cymru/view/2092910/2097838/">Bye-gones, "The nomenclature of Welsh slates"</a></li>
+<li><a href="https://www.nationaltrust.org.uk/penrhyn-castle/features/penrhyn-castle-and-the-transatlantic-slave-trade">National Trust, Penrhyn Castle and the transatlantic slave trade</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Slate_industry_in_Wales">Slate industry in Wales</a>; <a href="https://whc.unesco.org/document/185393">UNESCO additional information (1898 workforce)</a>; <a href="https://www.scribd.com/document/291355597/GATreport-129-Compressed">Gwynedd Archaeological Trust report</a></li>
+<li><a href="https://museum.wales/collections/online/object/ac4a4203-30da-38ec-847b-737fc2d51a1c">Museum Wales, silicosis campaign banner</a>; <a href="https://museum.wales/news/148/Hot-topics-on-the-Caban-agenda/">Museum Wales, the Caban</a></li>
+<li><a href="https://www.peoplescollection.wales/content/penrhyn-lockout-1900-1903">People's Collection Wales, the Penrhyn Lockout</a>; <a href="https://tuc150.tuc.org.uk/stories/the-great-penrhyn-quarry-strike/">TUC 150, the great Penrhyn quarry strike</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Slate_Belt">Slate Belt</a>; <a href="https://canals.org/?p=16451">Run on Celtic Power (Robert Morris Jones)</a></li>
+<li><a href="https://www.cupapizarras.com/usa/?p=198483">Cupa Pizarras, Spanish and UK slates</a>; <a href="https://unesco.org.uk/?p=201175">UNESCO UK, 2021 inscription</a></li>
+</ul>
+]]></content:encoded>
+      <enclosure url="https://willhild-ai.github.io/architecture-podcast/episodes/episode-02-split-stone.mp3" length="9011840" type="audio/mpeg"/>
+      <guid isPermaLink="false">architecture-podcast-ep02-split-stone</guid>
+      <link>https://willhild-ai.github.io/architecture-podcast/#episode-2</link>
+      <pubDate>Sun, 20 Dec 2026 19:58:00 -0500</pubDate>
+      <itunes:duration>751</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://willhild-ai.github.io/architecture-podcast/episodes/episode-02-transcript.vtt" type="text/vtt" language="en"/>
+    </item>
     <item>
       <title>A Temple on the Roof: The Georgian Dormer and Its American Revival</title>
       <itunes:title>A Temple on the Roof: The Georgian Dormer and Its American Revival</itunes:title>
